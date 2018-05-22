@@ -16,6 +16,11 @@ NOTE: Keep in mind the gcm_sender_id is the same for ALL apps in the world, so d
 
 Then link it in the head of the index.html.
 
+<head>
+  <!-- omitted -->
+  <link rel="manifest" href="/manifest.json">
+</head>
+
 ***
 
 
