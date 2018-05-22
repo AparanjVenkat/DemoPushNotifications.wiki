@@ -1,10 +1,3 @@
-**Web Push Notifications are actually based on two separate browser standards:**
-* Push API - this is an API that allows messages to be pushed from a server to a browser (even when the site isn't focused or the browser is closed)
+# Send Push Notifications in Angular With Firebase Cloud Messaging.
 
-* Notifications API: displays native system notifications to the user.
-
-The Push API is what allows the message to be pushed from a server to the browser, and the Notifications API is what allows the message to be displayed, once it gets to the browser.
-
-But notice that we can't push notifications from our server directly to the user's browser. Instead, only certain servers that browser development companies (like Google, Mozilla, etc.) specifically choose will be able to push notifications to a given browser.
-
-These servers are known as a Browser Push Service. Note that for example, the Push Service used by Chrome is different than the one used by Firefox, and each Push Service is under control of the corresponding browser company.
+Push notifications are something we normally think about with native iOS and Android apps, but they can also be used in web apps with browsers supporting service workers. In this lesson, we are going to use the Firebase Cloud Messaging JS library to send notifications to users in an Angular 4 app.
